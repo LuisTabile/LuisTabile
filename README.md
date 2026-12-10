@@ -9,7 +9,8 @@ I'm a full-stack developer focused on building web applications with **MongoDB, 
 - **Front end:** React, Next.js, JavaScript, TypeScript, HTML, CSS, Tailwind CSS, Bootstrap and Vite
 - **Back end:** Node.js, Express, PHP, Java and Spring Boot
 - **Databases:** MongoDB and MySQL
-- **Other tools and technologies:** Python, OpenCV, Electron, Socket.IO, Sequelize, Ansible, Shell and PowerShell
+- **Other languages in my projects:** Python, C, C++, Dart, Kotlin, Swift and SQL
+- **Tools and libraries:** OpenCV, Electron, Socket.IO, Sequelize, Docker, Ansible, Shell and PowerShell
 
 ## 📂 Projects
 
